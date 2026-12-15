@@ -23,7 +23,7 @@
 - **Finds products by meaning.** A search for "warm jacket for hiking" finds products that say "insulated outdoor parka".
 - **Reads the query.** AppIn understands typos, product descriptions and a price limit in the query.
 - **Works in 100+ languages.** You do not need a separate setup for each language.
-- **Answers in a chat.** AppIn AI is a chat assistant that finds products and answers questions about your store.
+- **Builds custom AI chats.** We build an AI chat assistant to fit the needs of each client.
 
 ### Get started
 
@@ -31,7 +31,6 @@
 |---|---|
 | WooCommerce | [AppIn Search on WordPress.org](https://wordpress.org/plugins/appinio-search/) |
 | Shopify | [AppIn Search on the Shopify App Store](https://apps.shopify.com/appinio-search) |
-| WordPress chat | [AppIn AI chat on WordPress.org](https://wordpress.org/plugins/appinio-chat/) |
 | Any site | [REST API](https://docs.app-in.io) |
 
 You can start free. You do not need a card.
@@ -49,7 +48,4 @@ The response gives the matching products in order of relevance. Read the [API re
 
 ### Open source
 
-The WordPress plugins are open source (GPL-2.0):
-
-- [appin-woocommerce](https://github.com/app-in-io/appin-woocommerce) — AppIn Search for WooCommerce
-- [appin-chat](https://github.com/app-in-io/appin-chat) — AppIn AI chat for WordPress
+The WooCommerce plugin is open source (GPL-2.0): [appin-woocommerce](https://github.com/app-in-io/appin-woocommerce).
